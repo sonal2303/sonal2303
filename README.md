@@ -113,6 +113,36 @@
 
 ## 🤝 Let's Connect
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/sonal-kumari-65963630a/](https://www.linkedin.com/in/sonal-kumari-65963630a/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:sonalkumarisona2303\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sonal-kumari-65963630a/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 
-\<p align="center">   ⭐ Thanks for visiting my profile! Let's learn, build and grow together. \</p>
+  <a href="mailto:sonalkumarisona2303@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
+  <a href="https://github.com/sonal2303">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+
+  <a href="https://leetcode.com/u/sonal23_03/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+</p>
+
+<p align="center">
+  <b>💬 Let's Connect, Collaborate & Build Something Amazing!</b>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+  <br/>
+  <i>Keep Learning | Keep Building | Keep Growing 🚀</i>
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+
