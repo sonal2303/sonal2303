@@ -1,4 +1,4 @@
-# Hi there, I'm Sonal👋
+# Hi there, I'm Sonal Kumari 👋
 
 <h3 align="center">
   Python Developer | Backend Development | Full Stack & AI/ML Enthusiast
@@ -24,7 +24,11 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,django,fastapi,html,css,mysql,postgres,docker,git,github,vscode" alt="My Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,java,django,fastapi,html,css,mysql,postgres,docker,git,github,vscode" alt="Tech Stack" />
+</p>
+
+<p align="center">
+  <b>Python • Java • Django • FastAPI • HTML • CSS • MySQL • PostgreSQL • Docker • Git • GitHub • VS Code</b>
 </p>
 
 ### Additional Technologies & Concepts
@@ -33,43 +37,44 @@
 - **Database:** MySQL, PostgreSQL
 - **Python Libraries:** Pydantic, SQLAlchemy, BeautifulSoup
 - **Tools:** Git, GitHub, VS Code, Docker
-- **Fundamentals:** Data Structures & Algorithms, OOP
+- **Fundamentals:** Data Structures & Algorithms, Object-Oriented Programming
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. Proactive Supply-Chain Decision System
+### 1. Proactive Supply-Chain Decision, Ripple & Recovery Intelligence System
 
-**Python | Pydantic | Inventory Simulation**
+**Python | Pydantic | Inventory Simulation | EPAM Team Photon**
 
-- Developed hourly inventory depletion logic.
-- Simulated stock consumption over a 72-hour horizon.
+- Developed hourly inventory depletion logic using initial stock and consumption rates.
+- Simulated inventory consumption over a 72-hour horizon.
 - Identified stockout timing.
-- Prepared structured Pydantic models.
-- Verified 9/9 local test cases.
+- Prepared structured Pydantic models for simulation output.
+- Created automated test cases and verified 9/9 tests passing locally.
 
-*EPAM Team Photon project — share detailed implementation publicly only if permitted.*
+*Note: This is an EPAM trainee project. Share implementation details or source code publicly only if permitted.*
 
 ### 2. Shopkart – E-Commerce Website
 
 **Python | Django**
 
-- Developed an e-commerce application.
-- Implemented user login and registration.
-- Built shopping cart and add-to-list functionality.
-- Developed backend functionality using Django.
+- Developed an e-commerce application with user authentication.
+- Implemented login and registration functionality.
+- Built shopping cart and add-to-list features.
+- Developed the application backend using Django.
 
-[View Repository](https://github.com/sonal2303/Shopkart)
+🔗 [View Repository](https://github.com/sonal2303/Shopkart)
 
 ### 3. Web Scraping
 
 **Python | BeautifulSoup**
 
-- Extracted information from web pages.
-- Retrieved product names, prices and links.
+- Extracted webpage data using BeautifulSoup.
+- Retrieved product information such as names, prices and links.
+- Practiced web data extraction and processing.
 
-[View Repository](https://github.com/sonal2303/Web_Scraping_usingpy)
+🔗 [View Repository](https://github.com/sonal2303/Web_Scraping_usingpy)
 
 ---
 
@@ -84,58 +89,48 @@
   <img width="70%" src="https://streak-stats.demolab.com?user=sonal2303&theme=tokyonight&hide_border=true" />
 </p>
 
-
 ---
 
 ## 💻 Coding Profiles
-
 
 <p align="center">
   <a href="https://leetcode.com/u/sonal23_03/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
   </a>
-
-  <a href="https://github.com/sonal2303">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-  </a>
 </p>
+
 ---
 
 ## 🏆 Certifications & Experience
 
-- Copado Certified – Agentia Advanced.
-- Copado Certified – Data 360.
-- Foundational Course on Applied Machine Learning and AI – CII Centre for AI.
-- ServiceNow Virtual Internship – SmartBridge & AICTE.
-- Python Programming Internship – Hex Softwares.
+- 🏅 **Copado Certified – Agentia Advanced**, Copado.
+- 🏅 **Copado Certified – Data 360**, Copado.
+- 🤖 Foundational Course on Applied Machine Learning and AI – CII Centre for AI.
+- ☁️ ServiceNow Virtual Internship Program – ServiceNow, SmartBridge & AICTE.
+- 💻 Python Programming Internship – Hex Softwares Pvt. Ltd.
 
 ---
 
 ## 🎯 My Goals
 
-- Build impactful full-stack applications.
-- Strengthen Python and backend development.
-- Explore Artificial Intelligence and Machine Learning.
-- Improve DSA and problem-solving skills.
-- Contribute to open-source projects.
+- 🚀 Build impactful full-stack applications.
+- 💻 Strengthen Python and backend development skills.
+- 🤖 Explore Artificial Intelligence and Machine Learning.
+- 🧠 Improve Data Structures & Algorithms and problem-solving.
+- 🌍 Contribute to open-source projects.
+- 📈 Continuously learn and grow as a software developer.
 
 ---
 
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sonal-kumari-65963630a/" target="_blank">
+  <a href="https://www.linkedin.com/in/sonal-kumari-65963630a/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-
   <a href="mailto:sonalkumarisona2303@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-
-  <a href="https://github.com/sonal2303">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-
   <a href="https://leetcode.com/u/sonal23_03/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
@@ -150,8 +145,3 @@
   <br/>
   <i>Keep Learning | Keep Building | Keep Growing 🚀</i>
 </p>
-
----
-
-
-
