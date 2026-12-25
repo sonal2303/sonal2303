@@ -1,8 +1,12 @@
 # Hi there, I'm Sonal👋
 
-### Python Developer | Backend Development | Full Stack & AI/ML Enthusiast
+<h3 align="center">
+  Python Developer | Backend Development | Full Stack & AI/ML Enthusiast
+</h3>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Practical+Software+Solutions;Python+%7C+Django+%7C+FastAPI;Exploring+AI+%26+Machine+Learning;Learning+Every+Day%2C+Building+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Building+Practical+Software+Solutions;Python+%7C+Django+%7C+FastAPI;Exploring+AI+%26+Machine+Learning;Learning+Every+Day%2C+Building+Every+Day)" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Practical+Software+Solutions;Python+%7C+Django+%7C+FastAPI;Exploring+AI+%26+Machine+Learning;Learning+Every+Day%2C+Building+Every+Day" alt="Typing SVG" />
+</p>
 
 ---
 
@@ -19,11 +23,17 @@
 
 ## 🛠️ Tech Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,django,fastapi,html,css,mysql,postgres,docker,git,github,vscode](https://skillicons.dev/icons?i=python,java,django,fastapi,html,css,mysql,postgres,docker,git,github,vscode)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,django,fastapi,html,css,mysql,postgres,docker,git,github,vscode" alt="My Tech Stack" />
+</p>
 
-**Also familiar with:** Pydantic, SQLAlchemy, REST APIs, BeautifulSoup and OOP.
+### Additional Technologies & Concepts
+
+- **Backend:** Django, FastAPI, REST APIs
+- **Database:** MySQL, PostgreSQL
+- **Python Libraries:** Pydantic, SQLAlchemy, BeautifulSoup
+- **Tools:** Git, GitHub, VS Code, Docker
+- **Fundamentals:** Data Structures & Algorithms, OOP
 
 ---
 
@@ -143,6 +153,5 @@
 
 ---
 
-## 🤝 Let's Connect
 
 
