@@ -89,17 +89,25 @@
 <p align="center">
   <i>Consistently learning, coding and building projects.</i>
 </p>
----
+
 
 ## 💻 Coding Profiles
 
 <p align="center">
-  <a href="https://leetcode.com/u/sonal23_03/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
+  <a href="https://leetcode.com/u/sonal23_03/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+
+  <a href="https://www.geeksforgeeks.org/profile/sonalkumarg3rr" target="_blank">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
+  </a>
+
+  <a href="https://www.hackerrank.com/profile/sonalkumarisona1" target="_blank">
+    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
   </a>
 </p>
 
----
+
 
 ## 🏆 Certifications & Experience
 
