@@ -1,4 +1,4 @@
-# Hi there, I'm Sonal Kumari 👋
+# Hi there, I'm Sonal👋
 
 <h3 align="center">
   Python Developer | Backend Development | Full Stack & AI/ML Enthusiast
@@ -81,14 +81,14 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sonal2303&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonal2303&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sonal2303&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub Stats" />
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonal2303&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=sonal2303&theme=tokyonight&hide_border=true" />
+  <i>Consistently learning, coding and building projects.</i>
 </p>
-
 ---
 
 ## 💻 Coding Profiles
