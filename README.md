@@ -65,28 +65,30 @@
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=sonal2303&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sonal2303\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sonal2303&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sonal2303\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sonal2303&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonal2303&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=sonal2303&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sonal2303\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=sonal2303&theme=tokyonight&hide_border=true" />
+</p>
+
 
 ---
 
 ## 💻 Coding Profiles
 
-\<p align="center">
-&#x20; \<a href="[https://leetcode.com/u/sonal23_03/](https://leetcode.com/u/sonal23_03/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/sonal2303](https://github.com/sonal2303)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
 
+<p align="center">
+  <a href="https://leetcode.com/u/sonal23_03/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
+  </a>
+
+  <a href="https://github.com/sonal2303">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+  </a>
+</p>
 ---
 
 ## 🏆 Certifications & Experience
